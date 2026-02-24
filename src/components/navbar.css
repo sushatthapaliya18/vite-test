@@ -1,0 +1,43 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar container */
+nav {
+  background-color: #1e293b;   /* dark blue */
+  padding: 15px 40px;
+}
+
+/* Remove bullet points */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+/* List items */
+nav ul li {
+  font-size: 18px;
+}
+
+/* Links */
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+nav ul li a:hover {
+  color: #0fa3d4;   /* light blue */
+}
+
+/* Active effect (optional) */
+nav ul li a:active {
+  color: #0ea5e9;
+}
